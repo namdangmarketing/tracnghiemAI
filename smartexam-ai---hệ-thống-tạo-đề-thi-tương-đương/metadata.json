@@ -1,0 +1,7 @@
+{
+  "name": "SmartExam AI - Hệ thống Tạo Đề thi Tương đương",
+  "description": "Ứng dụng AI giúp giáo viên phân tích đề thi gốc và tự động sinh ra các bộ đề tương đương về độ khó và kiến thức, hỗ trợ LaTeX và xuất file Word chuyên nghiệp.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
